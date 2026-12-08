@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Confirm Submission</title>
+</head>
+<body>
+  <h2>Confirm Form Submission</h2>
+  <form onsubmit="return confirmSubmit(event)">
+    <input name="name" value="Aryan" aria-label="Name">
+    <button>Submit</button>
+    <p id="out"> </p>
+  </form>
+  <script>
+  function confirmSubmit(event) {if (!confirm("Do you want to submit the form?")) { event.preventDefault(); document.getElementById("out").textContent = "Submission cancelled.";
+  return false;
+  return true;}}
+  </script>
+</body>
+</html>

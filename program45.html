@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Image Slider</title>
+</head>
+<body>
+  <h2>Image Slider</h2>
+  <img id="photo" src="image1.webp" alt="Landscape" width="300"><br>
+  <button onclick="move(-1)">Previous Image</button>
+  <button onclick="move(1)">Next Image</button>
+  <script>
+  let images = ["image1.jpg", "image2.jpg", "image3.jpg"];
+  let index = 0;
+  function move(step) {index = (index + step + images.length) % images.length;       document.getElementById("photo").src = images[index];}
+  </script>
+</body>
+</html>

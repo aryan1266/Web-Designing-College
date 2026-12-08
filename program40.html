@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Prevent Empty Submission</title>
+</head>
+<body>
+  <h2>Enter Name</h2>
+  <form onsubmit="return check(event)">
+    <input id="name" type="text" aria-label="Name">
+    <button>Submit</button><p id="out"></p>
+  </form>   <script>     function check(event) {
+    if (!document.getElementById("name").value.trim()) {event.preventDefault();alert("Input cannot be empty!");document.getElementById("out").textContent = "Submission prevented.";return false;}
+     return true;
+     }
+  </script>
+</body>
+</html>

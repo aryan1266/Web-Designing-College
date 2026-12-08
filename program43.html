@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Delete Confirmation</title>
+</head>
+<body>
+  <h2>Delete Confirmation</h2>
+  <button onclick="deleteItem()">Delete</button>
+  <p id="out"></p>
+  <script>
+  function deleteItem() {let yes = confirm("Are you sure you want to delete?");     let message = yes ? "Item deleted." : "Deletion cancelled.";
+  alert(message);
+  document.getElementById("out").textContent = message;}
+  </script>
+</body>
+</html>

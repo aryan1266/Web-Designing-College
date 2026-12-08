@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Required Field</title>
+</head>
+<body>
+  <h2>Required Field Validation</h2>
+  <form onsubmit="return validate(event)">
+    <label>Name: <input id="name"></label>
+    <button>Submit</button>
+    <p id="out"></p>
+  </form>   <script>
+  function validate(event) {
+    event.preventDefault();
+    let empty = !document.getElementById("name").value.trim();
+    document.getElementById("out").textContent = empty ? "Name is required." : "Form validated.";
+    return !empty;     }
+  </script>
+</body>
+</html>
